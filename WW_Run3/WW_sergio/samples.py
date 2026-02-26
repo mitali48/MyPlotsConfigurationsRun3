@@ -14,7 +14,7 @@ dataSteps = 'DATAl1loose2022v12__fakeW'
 mcProduction2 = 'Summer22EE_130x_nAODv12_Full2022v12'
 dataReco2 = 'Run2022EE_Prompt_nAODv12_Full2022v12'
 mcSteps2 = 'MCl1loose2022EEv12__MCCorr2022EEv12_ReRecoE_PromptFG'
-fakeSteps2 = 'DATAl1loose2022EFGv12__fakeW'
+fakeSteps2 = 'DpATAl1loose2022EFGv12__fakeW'
 dataSteps2 = 'DATAl1loose2022EFGv12__fakeW'
 
 ##############################################
